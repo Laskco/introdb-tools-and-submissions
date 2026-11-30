@@ -1,0 +1,166 @@
+{
+  "items": [
+    {
+      "segment_type": "outro",
+      "season": 1,
+      "episode": 1,
+      "start_sec": 1365.948,
+      "end_sec": 1456.956,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "intro",
+      "season": 1,
+      "episode": 2,
+      "start_sec": 51.051,
+      "end_sec": 141.016,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "outro",
+      "season": 1,
+      "episode": 2,
+      "start_sec": 1365.99,
+      "end_sec": 1456.997,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "intro",
+      "season": 1,
+      "episode": 3,
+      "start_sec": 104.021,
+      "end_sec": 193.985,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "outro",
+      "season": 1,
+      "episode": 3,
+      "start_sec": 1365.99,
+      "end_sec": 1456.997,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "intro",
+      "season": 1,
+      "episode": 4,
+      "start_sec": 41.041,
+      "end_sec": 131.006,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "outro",
+      "season": 1,
+      "episode": 4,
+      "start_sec": 1365.99,
+      "end_sec": 1456.997,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "intro",
+      "season": 1,
+      "episode": 5,
+      "start_sec": 100.017,
+      "end_sec": 189.981,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "outro",
+      "season": 1,
+      "episode": 5,
+      "start_sec": 1366.031,
+      "end_sec": 1460.94,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "intro",
+      "season": 1,
+      "episode": 6,
+      "start_sec": 84.042,
+      "end_sec": 174.049,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "outro",
+      "season": 1,
+      "episode": 6,
+      "start_sec": 1366.031,
+      "end_sec": 1460.98,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "intro",
+      "season": 1,
+      "episode": 7,
+      "start_sec": 170.045,
+      "end_sec": 260.01,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "outro",
+      "season": 1,
+      "episode": 7,
+      "start_sec": 1365.948,
+      "end_sec": 1460.86,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "intro",
+      "season": 1,
+      "episode": 8,
+      "start_sec": 107.024,
+      "end_sec": 196.988,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "outro",
+      "season": 1,
+      "episode": 8,
+      "start_sec": 1365.948,
+      "end_sec": 1461.57,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "outro",
+      "season": 1,
+      "episode": 9,
+      "start_sec": 1296.337,
+      "end_sec": 1364.905,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "intro",
+      "season": 1,
+      "episode": 11,
+      "start_sec": 168.043,
+      "end_sec": 258.008,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    },
+    {
+      "segment_type": "outro",
+      "season": 1,
+      "episode": 11,
+      "start_sec": 1366.031,
+      "end_sec": 1457.039,
+      "imdb_id": "tt3104246",
+      "tvdb_id": 272317
+    }
+  ]
+}
