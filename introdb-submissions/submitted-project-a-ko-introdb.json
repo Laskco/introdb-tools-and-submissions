@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "imdb_id": "tt0091794",
+      "tmdb_id": 42025,
+      "is_movie": true,
+      "segment_type": "outro",
+      "start_sec": 4774.52,
+      "end_sec": 4989.485
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "segment_type": "outro",
+      "season": 1,
+      "episode": 1,
+      "start_sec": 2808.097,
+      "end_sec": 2988.097,
+      "imdb_id": "tt0100421",
+      "tvdb_id": 376529
+    },
+    {
+      "segment_type": "recap",
+      "season": 1,
+      "episode": 1,
+      "start_sec": 2988.097,
+      "end_sec": 3012.009,
+      "imdb_id": "tt0100421",
+      "tvdb_id": 376529
+    },
+    {
+      "segment_type": "outro",
+      "season": 1,
+      "episode": 2,
+      "start_sec": 2926.507,
+      "end_sec": 3097.15,
+      "imdb_id": "tt0100421",
+      "tvdb_id": 376529
+    }
+  ]
+}
