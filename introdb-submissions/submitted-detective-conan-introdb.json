@@ -21932,6 +21932,42 @@
       "segment_type": "outro",
       "start_sec": 1329.056,
       "end_sec": 1409.036
+    },
+    {
+      "imdb_id": "tt0131179",
+      "tvdb_id": 72454,
+      "season": 34,
+      "episode": 36,
+      "segment_type": "intro",
+      "start_sec": 90.007,
+      "end_sec": 204.996
+    },
+    {
+      "imdb_id": "tt0131179",
+      "tvdb_id": 72454,
+      "season": 34,
+      "episode": 36,
+      "segment_type": "outro",
+      "start_sec": 1324.281,
+      "end_sec": 1404.236
+    },
+    {
+      "imdb_id": "tt0131179",
+      "tvdb_id": 72454,
+      "season": 34,
+      "episode": 37,
+      "segment_type": "intro",
+      "start_sec": 190.982,
+      "end_sec": 305.972
+    },
+    {
+      "imdb_id": "tt0131179",
+      "tvdb_id": 72454,
+      "season": 34,
+      "episode": 37,
+      "segment_type": "outro",
+      "start_sec": 1345.01,
+      "end_sec": 1424.965
     }
   ]
 }
