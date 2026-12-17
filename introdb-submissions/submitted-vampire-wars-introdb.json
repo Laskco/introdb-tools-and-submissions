@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "imdb_id": "tt1176472",
+      "tvdb_id": 107096,
+      "tmdb_id": 142356,
+      "is_movie": true,
+      "segment_type": "outro",
+      "start_sec": 2986.067,
+      "end_sec": 3318.432
+    }
+  ]
+}

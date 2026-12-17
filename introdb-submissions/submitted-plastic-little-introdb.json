@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "imdb_id": "tt0110845",
+      "tvdb_id": 45677,
+      "tmdb_id": 16224,
+      "is_movie": true,
+      "segment_type": "outro",
+      "start_sec": 2611.206,
+      "end_sec": 2837
+    },
+    {
+      "imdb_id": "tt0110845",
+      "tvdb_id": 45677,
+      "tmdb_id": 16224,
+      "is_movie": true,
+      "segment_type": "post-credits",
+      "start_sec": 2837,
+      "end_sec": 2853.601
+    }
+  ]
+}

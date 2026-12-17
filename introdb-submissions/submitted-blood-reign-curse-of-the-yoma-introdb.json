@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "imdb_id": "tt0161113",
+      "tvdb_id": 85077,
+      "season": 1,
+      "episode": 1,
+      "segment_type": "outro",
+      "start_sec": 2130,
+      "end_sec": 2263.3
+    },
+    {
+      "imdb_id": "tt0161113",
+      "tvdb_id": 85077,
+      "season": 1,
+      "episode": 2,
+      "segment_type": "outro",
+      "start_sec": 2215,
+      "end_sec": 2345.8
+    }
+  ]
+}

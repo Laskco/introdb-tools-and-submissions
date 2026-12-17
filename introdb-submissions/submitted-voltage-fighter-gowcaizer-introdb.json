@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "imdb_id": "tt0204034",
+      "tvdb_id": 261527,
+      "season": 1,
+      "episode": 1,
+      "segment_type": "outro",
+      "start_sec": 2659.665,
+      "end_sec": 2787.118
+    },
+    {
+      "imdb_id": "tt0204034",
+      "tvdb_id": 261527,
+      "season": 1,
+      "episode": 2,
+      "segment_type": "outro",
+      "start_sec": 1556.5,
+      "end_sec": 1713.712
+    },
+    {
+      "imdb_id": "tt0204034",
+      "tvdb_id": 261527,
+      "season": 1,
+      "episode": 3,
+      "segment_type": "outro",
+      "start_sec": 1627.167,
+      "end_sec": 1789.788
+    }
+  ]
+}

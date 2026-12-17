@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "imdb_id": "tt0813396",
+      "tvdb_id": 201091,
+      "season": 1,
+      "episode": 1,
+      "segment_type": "outro",
+      "start_sec": 2393.5,
+      "end_sec": 2573
+    },
+    {
+      "imdb_id": "tt0813396",
+      "tvdb_id": 201091,
+      "season": 1,
+      "episode": 2,
+      "segment_type": "outro",
+      "start_sec": 2473,
+      "end_sec": 2601.5
+    },
+    {
+      "imdb_id": "tt0813396",
+      "tvdb_id": 201091,
+      "season": 1,
+      "episode": 3,
+      "segment_type": "outro",
+      "start_sec": 2268,
+      "end_sec": 2433.5
+    }
+  ]
+}

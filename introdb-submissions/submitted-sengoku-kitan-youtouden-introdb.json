@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "imdb_id": "tt5317270",
+      "tvdb_id": 171491,
+      "season": 1,
+      "episode": 1,
+      "segment_type": "outro",
+      "start_sec": 2279.467,
+      "end_sec": 2440.855
+    },
+    {
+      "imdb_id": "tt5317270",
+      "tvdb_id": 171491,
+      "season": 1,
+      "episode": 2,
+      "segment_type": "outro",
+      "start_sec": 2247.5,
+      "end_sec": 2411.951
+    },
+    {
+      "imdb_id": "tt5317270",
+      "tvdb_id": 171491,
+      "season": 1,
+      "episode": 3,
+      "segment_type": "outro",
+      "start_sec": 2565.5,
+      "end_sec": 2690.533
+    },
+    {
+      "imdb_id": "tt5317270",
+      "tvdb_id": 171491,
+      "season": 1,
+      "episode": 3,
+      "segment_type": "recap",
+      "start_sec": 2690.533,
+      "end_sec": 2781.279
+    }
+  ]
+}
